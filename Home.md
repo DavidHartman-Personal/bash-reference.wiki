@@ -7,8 +7,8 @@ This repository contains references, utilities and information about various scr
 
 
 ## References
-* [GNU Main Bash page](https://www.gnu.org/software/bash/manual/)
-* [Bash reference text file](https://www.gnu.org/software/bash/manual/bash.txt)
-* [Bash Reference Manual](https://tiswww.case.edu/php/chet/bash/bashref.html)
+* [GNU Main Bash page](https://www.gnu.org/software/bash/manual/) - The main bash page from gnu.  Provides and overview of how bash works
+* [Bash reference text file](https://www.gnu.org/software/bash/manual/bash.txt) - A plain text file version of the GNU documentation 
+* [Bash Reference Manual](https://tiswww.case.edu/php/chet/bash/bashref.html) - An HTML version of the GNU Documentation
 
 
